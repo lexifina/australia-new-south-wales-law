@@ -1,0 +1,21 @@
+{
+ "corpus": "au/new-south-wales/acts",
+ "path": "australia/new-south-wales/acts",
+ "acts": 668,
+ "future_branch": "future",
+ "publisher": "NSW Parliamentary Counsel's Office (legislation.nsw.gov.au)",
+ "name": "New South Wales",
+ "code": "AU-NSW",
+ "language": "en",
+ "coverage": "668 acts, 693 dated versions from 1881-12-16 to 2026-07-08",
+ "history": "in-force",
+ "history_from": "1881-12-16",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: NSW Parliamentary Counsel's Office (legislation.nsw.gov.au).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
